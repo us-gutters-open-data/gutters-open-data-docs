@@ -1,0 +1,8 @@
+site_name: "Gutter Services Open Data Hub"
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
+  - Methodology: methodology.md
+  - Cities:
+      - "Montgomery, AL": cities/montgomery-al-gutters.md
